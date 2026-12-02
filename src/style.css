@@ -100,7 +100,7 @@ h1, h2, h3, p { margin-top: 0; }
 .why-image { height: 460px; position: relative; }
 .why-image img { width: 100%; height: 100%; object-fit: cover; }
 .image-note { position: absolute; bottom: -23px; right: -24px; background: var(--sand); color: var(--forest); padding: 19px 23px; font: italic 16px/1.4 var(--serif); }
-.why-copy h2 { margin-bottom: 19px; }
+.why-copy h2 { margin-bottom: 19px; } 
 .why-lead { color: #777972; font-size: 12px; line-height: 1.85; max-width: 460px; }
 .benefits { margin-top: 30px; }
 .benefit { border-top: 1px solid #e9e7df; display: grid; grid-template-columns: 36px 1fr auto; align-items: center; gap: 12px; padding: 15px 0; }
